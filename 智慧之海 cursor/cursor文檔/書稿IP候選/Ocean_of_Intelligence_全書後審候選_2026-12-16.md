@@ -1,10 +1,10 @@
 # OceanAI: Ocean of Intelligence｜《智慧之海》
 
-**Consolidated review manuscript · 2026-12-16 Pacific Time｜2026-12-16 太平洋時間・全書後審合讀稿**
+**Full-book review candidate · 2026-12-16 Pacific Time｜2026-12-16 太平洋時間・24 章全書後審候選稿**
 
-This edition assembles the current review candidates for all 24 chapters. Chapter 6 uses the 6.2 Bauhaus revision and Chapters 21–24 use v0.2. The front matter is included as currently stored. Chapter text is not edited in this assembly; private source links are omitted. This is not a locked or published edition.
+This is the reading copy for all 24 chapters. It includes the consolidated Opening, the existing Preface, the Bauhaus passage in 6.2, and the v0.2 chapters for Part VI. The agreed editorial changes are incorporated here. It remains a review candidate.
 
-本份合讀稿選用 24 章的現行後審候選。第六章用含 6.2 包浩斯補訂的版本，第 21–24 章用 v0.2。卷首按現存版本收錄。彙編不改正文；略去私人來源連結。未鎖定、未切換網站用稿。
+這是供全書後審閱讀的 24 章候選稿。收錄整理後的開篇、原前言、第 6.2 節的包浩斯補訂，以及第六部第 21–24 章 v0.2。這輪確認要改的地方已直接整合在這一份。未鎖定，未切換網站用稿。
 
 
 ---
@@ -314,7 +314,7 @@ We are part of the universe even when we are observing it. The person asking a q
 
 ## 1.5 Live Well
 
-When something we create gives us a new ability, we have reason to value the achievement. But we still have to ask what changes in the lives of people who will live with it. A substantial gain in what we can do may make little difference to how our days go. A smaller gain may change a part of life that matters a great deal. Both are worth understanding. Knowing how well something works does not settle what kind of life it helps make possible.
+A new ability is an achievement worth recognizing. But the ability to make a thing is only the beginning of the decision to make it. What might it make room for in the lives of the people who will live with it? What might they be able to begin or carry on doing, and what might become harder for them to do? The answers can give us a reason to create, or a reason to leave a possibility unrealized.
 
 We feel this difference when we ask what happens to time that has been saved. How much time a task takes is one question. Who gets to decide how to spend the time that is left is another. People can be expected to take on more as soon as they are able to finish sooner. If they get to choose, the same gain can leave them time for things they have had to set aside. Time saved does not automatically become time people are free to use.
 
@@ -396,7 +396,7 @@ Curiosity can get us started. As the work takes shape, we can begin to see what 
 
 ## 1.5 何以好好生活
 
-創造讓人多了一種能力，這份成就有它的價值。接下來還得問：真正和它一起生活的人，日子會怎麼變？能力長進很多，生活未必跟著改變多少。能力只多了一點，也可能碰到生活裡很要緊的地方。兩件事都值得弄清楚。知道一件造物做得有多好，還不能回答有了它，人可以過怎樣的日子。
+多了一種能力，是值得肯定的成就。但能把一件事物做出來，還只是開始，接下來要決定值不值得做。有了它，人們的生活會多出什麼餘地？人可以開始做什麼、繼續做什麼？原來做得到的事，又有哪些會變得更難？弄清這些，我們才更知道什麼值得動手，又有哪些可能可以先不去實現。
 
 問一問省下來的時間去了哪裡，就能感覺到這個差別。一件事要花多久，是一個問題；剩下的時間由誰決定怎麼用，是另一個問題。人一做得快了，也可能馬上被要求多做一些。如果時間能由自己安排，同樣省下來的那一點，就有機會留給原先不得不擱下的事。省下時間，不表示人就多了自己能作主的時間。
 
@@ -1992,9 +1992,9 @@ An autonomous part can still depend on the whole for things it cannot provide. T
 
 ## 12.4 Unity Through Relations｜關係形成整體
 
-Parts with room of their own do not belong to a whole merely because they occupy neighboring positions. Their relations must give them some capacity in common that the parts would not have separately. Such relations can be as ordinary as recognizing a boundary in the same way, having compatible means of joining, or knowing where a commitment made by one part still holds for another. Through them, something that can happen in one part has an intelligible bearing on what is possible elsewhere.
+Parts with room of their own do not belong to a whole merely because they occupy neighboring positions. Their relations must give them common terms for how they can join and what they can count on from one another. Such relations can be as ordinary as recognizing a boundary in the same way, having compatible means of joining, or knowing where a commitment made by one part still holds for another. Through them, something that can happen in one part has an intelligible bearing on what is possible elsewhere.
 
-各部分各有餘地，即使彼此相鄰，也未必就構成整體。它們之間的關係，必須讓它們共同具備某種各自分開時無法擁有的能力。這些關係可以很平常：對同一道界線有共同理解，有彼此相容的接合方式，或知道一處所作的承諾到哪裡仍對另一處有效。有了這些關係，一處能做的事，才會以可以理解的方式影響別處的可能。
+各部分各有餘地，即使彼此相鄰，也未必就構成整體。它們之間要有共同遵循的條件，知道彼此怎麼相接、又有哪些事可以相互依靠。這些關係可以很平常：對同一道界線有共同理解，有彼此相容的接合方式，或知道一處所作的承諾到哪裡仍對另一處有效。有了這些關係，一處能做的事，才會以可以理解的方式影響別處的可能。
 
 For a relation to be shared, the parts need to understand it compatibly. This calls for enough agreement at the points where their capacities meet. Much less may be needed in the way each part is arranged internally. If agreement extends into every difference, the parts may lose precisely what made their contributions distinct. If it does not reach the places that connect them, each part may work in its own terms while the whole has very little that it can hold in common.
 
@@ -3404,9 +3404,9 @@ Artificial intelligence can take a place in this world when the capacities it br
 
 人工智能所帶來的能力若能為人所用，又無須讓每一項活動都以它的安排為準，它便能在這個世界有一個位置。人要能繼續做它所協助的事，也要能繼續做那些它從來沒有被造來協助的事。它的成效，可以從有了它以後哪些事成為可能看出，也可以從哪些事無須經過它，仍然能做看出。
 
-There is work for creation in keeping a world open. We can make things that give others a place to begin, even when they will use what we leave differently from us. We can also change or let go of what we have made when it takes away more possibilities than it opens. In either case, the worth of the work is tied to the lives that can continue around it, including lives we cannot know or arrange for ourselves.
+There is work for creation in keeping a world open. We can make things that give others a place to begin, even when they will use what we leave differently from us. We can also change or let go of what we have made when the possibilities it opens come at the cost of conditions other lives cannot do without. In either case, the worth of the work is tied to the lives that can continue around it, including lives we cannot know or arrange for ourselves.
 
-保持世界開放，也有創造可以做的事。我們可以做出讓別人有地方開始的事物，即使他們會用不同的方式對待我們留下的東西。當自己的造物堵住的可能多於它開啟的可能，我們也可以改變它，或讓它離開。無論如何，創造的價值都關係到它周圍還能延續怎樣的生活，包括我們無法了解，也無法代為安排的生活。
+保持世界開放，也有創造可以做的事。我們可以做出讓別人有地方開始的事物，即使他們會用不同的方式對待我們留下的東西。如果一件造物開啟的可能，是拿其他生命不可或缺的條件換來的，我們就該重新考慮，是要改變它，還是讓它離開。無論如何，創造的價值都關係到它周圍還能延續怎樣的生活，包括我們無法了解，也無法代為安排的生活。
 
 We began by asking what makes a possibility worth bringing into the world. We can now ask, as well, what must remain possible in the world after we have brought it there. There is no final arrangement that can answer this for everyone. The work is to make what we have reason to make, with enough care that those who come after us still have a world in which they can begin.
 
