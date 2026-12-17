@@ -3404,7 +3404,7 @@ Artificial intelligence can take a place in this world when the capacities it br
 
 人工智能所帶來的能力若能為人所用，又無須讓每一項活動都以它的安排為準，它便能在這個世界有一個位置。人要能繼續做它所協助的事，也要能繼續做那些它從來沒有被造來協助的事。它的成效，可以從有了它以後哪些事成為可能看出，也可以從哪些事無須經過它，仍然能做看出。
 
-There is work for creation in keeping a world open. We can make things that give others a place to begin, even when they will use what we leave differently from us. We can also change or let go of what we have made when the possibilities it opens come at the cost of conditions other lives cannot do without. In either case, the worth of the work is tied to the lives that can continue around it, including lives we cannot know or arrange for ourselves.
+There is work for creation in keeping a world open. We can make things that give others a place to begin, even when they will use what we leave differently from us. When the possibilities it opens come at the cost of conditions other lives cannot do without, we should consider changing what we made or letting it go. In either case, the worth of the work is tied to the lives that can continue around it, including lives we cannot know or arrange for ourselves.
 
 保持世界開放，也有創造可以做的事。我們可以做出讓別人有地方開始的事物，即使他們會用不同的方式對待我們留下的東西。如果一件造物開啟的可能，是拿其他生命不可或缺的條件換來的，我們就該重新考慮，是要改變它，還是讓它離開。無論如何，創造的價值都關係到它周圍還能延續怎樣的生活，包括我們無法了解，也無法代為安排的生活。
 
