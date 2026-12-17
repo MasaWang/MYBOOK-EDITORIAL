@@ -6,6 +6,8 @@ OceanAI / Artibird 系統架構、Runtime 與整合**工程規格書**（中英�
 
 定位於 [OceanAI系統架構規格書](../01-OceanAI系統架構規格書/README.md) v1.1（架構層）之下、[Artibird產品工程規格書](../03-Artibird產品工程規格書/README.md)（產品層）之上。Artibird 文件線僅含**產品**規格書。
 
+軟體工程師查閱系統工程中心：[OceanAI 系統工程規格書（軟體）](https://github.com/KristampsWong/iot-docs/blob/main/docs/oceanai-engineering/README.md)。
+
 | 上游 | 本書 | 下游 |
 |------|------|------|
 | [架構規格書 v1.1](../01-OceanAI系統架構規格書/README.md) | **工程規格書 v1.0**（本資料夾） | [產品工程規格書](../03-Artibird產品工程規格書/README.md) |
