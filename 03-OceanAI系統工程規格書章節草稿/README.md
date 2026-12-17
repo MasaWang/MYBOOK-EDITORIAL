@@ -7,7 +7,7 @@
 | 狀態 | 說明 |
 |------|------|
 | 所屬文件線 | **OceanAI** 系統工程規格（L2） |
-| 正本 | [OceanAI系統工程規格書 v1.0（19 章）](../OceanAI系統工程規格書/README.md) |
+| 正本 | [02-OceanAI系統工程規格書 v1.0（19 章）](../02-OceanAI系統工程規格書/README.md) |
 | 用途 | 歷史參考；內容已併入工程規格書正本 |
 
 [跨冊文件關係矩陣](../README.md#跨冊文件關係矩陣)
@@ -26,5 +26,5 @@
 
 ## 相關文件
 
-- [OceanAI系統工程規格書（19 章正本）](../OceanAI系統工程規格書/README.md)
-- [Artibird產品工程規格書](../Artibird產品工程規格書/README.md) — Artibird **產品**規格（非系統規格）
+- [02-OceanAI系統工程規格書（19 章正本）](../02-OceanAI系統工程規格書/README.md)
+- [04-Artibird產品工程規格書](../04-Artibird產品工程規格書/README.md) — Artibird **產品**規格（非系統規格）
