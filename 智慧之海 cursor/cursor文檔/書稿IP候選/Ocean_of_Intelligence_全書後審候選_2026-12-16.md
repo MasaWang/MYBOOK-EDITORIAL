@@ -79,38 +79,6 @@ The ocean remains within the life that emerged from it.
 
 Return is not repetition.
 
-## III. The Dawn of Continuity
-
-**Dawn returns, but the world does not return to where it began.**
-
-The light returns, but it falls upon a world already changed.
-
-The sun rises. Light moves. Air changes. People arrive and leave. Flowers bloom and fall. Time moves forward.
-
-None of this begins when an interface opens.
-
-And none of it ends when an interaction ends.
-
-What continues is not the same moment repeated, but a world carrying itself forward through change.
-
-**The world continues through change.**
-
-Thought has boundaries. A question may receive an answer, yet understanding does not have to end there.
-
-**A single response has boundaries. Continuous Thought seeks to move beyond them.**
-
-When intelligence enters this world, it enters something already in motion. It encounters what has already begun and what continues to change.
-
-Intelligence should not end with a single response. It should continue—through understanding, action, and responsibility.
-
-To continue in this world, intelligence must remain connected to what has already begun, understand what is changing, act within what continues, and remain responsible for what follows.
-
-**Return without repetition.**  
-**Change without rupture.**  
-**Beginning within continuation.**
-
----
-
 # 開篇
 
 ## I. The Voyage Begins｜航程開始
@@ -186,69 +154,35 @@ Artificial intelligence is beginning to move beyond the interface and into the s
 
 回歸，不是重複。
 
-## III. 持續的黎明
-
 ## III. The Dawn of Continuity｜持續的黎明
 
 **Dawn returns, but the world does not return to where it began.**
 
 **黎明再次到來，但世界並沒有回到最初的地方。**
 
-Dawn is both an ending and a beginning. The light returns, but the world has changed. Night has passed through it. Air has moved. Water has circulated. Life has rested, awakened, grown, and changed.
+What happened before does not disappear with the passing of a moment. It remains in what has changed, what has been carried forward, and what becomes possible next.
 
-黎明既是終點，也是起點。晨光再次到來，但世界已經改變。黑夜曾經經過，空氣已經流動，水體已經循環，生命休息、甦醒、生長，也發生了變化。
+此前發生的一切，不會隨著一個時刻的過去而消失。它留在已經發生的變化之中，留在被延續下來的事物之中，也留在接下來可能發生的一切之中。
 
-What continues is not the repetition of the same moment. The world carries what has happened forward into what happens next.
+What continues is not the same moment repeated, but a world carrying itself forward through change.
 
-持續的並不是同一時刻的重複。世界將已經發生的一切帶向前方，進入接下來發生的一切。
+持續的並不是同一時刻的重複，而是一個在變化之中不斷向前的世界。
 
-**The world continues through cycles.**
+**The world continues through change.**
 
-**世界在循環中持續。**
+**世界在變化中持續。**
 
-**Space continues through change.**
+The horizon is before us.
 
-**空間在變化中持續。**
+地平線就在前方。
 
-**Life continues through experience.**
+Let us begin.
 
-**生活在經歷中持續。**
+讓我們開始。
 
-**Intelligence continues through understanding.**
+**We see the ocean.**
 
-**智能在理解中持續。**
-
-**Thought continues beyond its boundaries.**
-
-**思想越過自身的邊界而持續。**
-
-Continuity is therefore more than persistence. It is the capacity to carry what matters forward through change.
-
-因此，連續性不只是延續存在。它是在變化之中，將重要之事帶向前方的能力。
-
-**Return without repetition.**
-
-**回歸而不重複。**
-
-**Change without rupture.**
-
-**變化而不中斷。**
-
-**Beginning within continuation.**
-
-**在持續之中開始。**
-
-This is why dawn matters.
-
-這就是黎明之所以重要的原因。
-
-It does not mark the moment when the world begins again.
-
-它所標誌的，並不是世界重新開始的時刻。
-
-**It marks the moment when what has continued becomes visible again.**
-
-**它標誌的是：一直持續著的一切，再次變得可見。**
+**我們看見海。**
 
 ---
 
