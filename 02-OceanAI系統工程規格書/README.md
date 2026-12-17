@@ -13,8 +13,6 @@ OceanAI / Artibird 系統架構、Runtime 與整合**工程規格書**（中英�
 
 敘事書稿（非規格）：[08-OceanAI系統](../08-OceanAI系統/README.md)｜[09-OceanAI系統架構](../09-OceanAI系統架構/README.md) — 見[跨冊矩陣](../README.md#跨冊文件關係矩陣)
 
-歷史章節草稿：[03-OceanAI系統工程規格書章節草稿](../03-OceanAI系統工程規格書章節草稿/README.md)（1–8 章，非正本）
-
 ## 章節目錄
 
 - [封面](chapters/00_封面.md)
