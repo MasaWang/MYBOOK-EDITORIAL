@@ -1,0 +1,22 @@
+{
+  "version": "v1.0",
+  "date": "2026-11-08",
+  "files": {
+    "README.md": {
+      "sha256": "148d8f9f61880ff5e54d730bf47ce26d23dca5d136d6bbd3ef4465aefa487494",
+      "bytes": 4236
+    },
+    "REVIEW.md": {
+      "sha256": "16dc5bcc5062420d68cb909244cce60518df8ce7f02f52de9b2a8ccefc987c08",
+      "bytes": 4795
+    },
+    "工程規格書/完整版.md": {
+      "sha256": "8359b49ac5ff7d3226e5ab9973b33bfaec91e337fe46cd17585f5799387c4614",
+      "bytes": 48610
+    },
+    "商業規格書/完整版.md": {
+      "sha256": "aa6b808c6e8a0504b5e3c5d48051c3cfdee2cb49b601e95f8c5754fb1739ecb3",
+      "bytes": 27909
+    }
+  }
+}

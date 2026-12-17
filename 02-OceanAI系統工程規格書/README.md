@@ -1,17 +1,33 @@
-# 02-OceanAI系統工程規格書｜System Specification v1.0
+# OceanAI系統工程規格書｜System Specification v1.0
 
 OceanAI / Artibird 系統架構、Runtime 與整合**工程規格書**（中英對照）。共 19 章。
 
-正式文件標題為 **《OceanAI / Artibird 系統規格書 v1.0》**（「Artibird」表示系統整合 Artibird 產品之語意）；庫內導航名 **02-OceanAI系統工程規格書**。本冊屬 **OceanAI 系統工程規格**，不是 Artibird 系統規格書。
+正式文件標題為 **《OceanAI / Artibird 系統規格書 v1.0》**（「Artibird」表示系統整合 Artibird 產品之語意）；庫內導航名 **OceanAI系統工程規格書**。本冊屬 **OceanAI 系統工程規格**，不是 Artibird 系統規格書。
 
-定位於 [01-OceanAI系統架構規格書](../01-OceanAI系統架構規格書/README.md) v1.1（架構層）之下、[03-Artibird產品工程規格書](../03-Artibird產品工程規格書/README.md)（產品層）之上。Artibird 文件線僅含**產品**規格書。
+定位於 [OceanAI系統架構規格書](../01-OceanAI系統架構規格書/README.md) v1.1（架構層）之下、[Artibird產品工程規格書](../03-Artibird產品工程規格書/README.md)（產品層）之上。Artibird 文件線僅含**產品**規格書。
 
 | 上游 | 本書 | 下游 |
 |------|------|------|
 | [架構規格書 v1.1](../01-OceanAI系統架構規格書/README.md) | **工程規格書 v1.0**（本資料夾） | [產品工程規格書](../03-Artibird產品工程規格書/README.md) |
 | 架構原則、治理 | 整合、Runtime、設備模型 | 單品硬體／韌體 |
 
-敘事書稿（非規格）：[07-OceanAI系統](../07-OceanAI系統/README.md)｜[08-OceanAI系統架構](../08-OceanAI系統架構/README.md) — 見[跨冊矩陣](../README.md#跨冊文件關係矩陣)
+敘事書稿（非規格）：[OceanAI系統架構](../07-OceanAI系統架構/README.md)｜[OceanAI系統](../08-OceanAI系統/README.md) — 見[跨冊矩陣](../README.md#跨冊文件關係矩陣)
+
+Runtime 正式規格（不取代本書各章）：[OceanAI Runtime 系統規格書 v1.0](02A-OceanAI%20Runtime系統規格書/README.md)
+
+雲端共用基礎服務候選（不取代本書各章）：[OceanAI 雲端共用基礎服務工程規格 v0.2](02B-OceanAI雲端共用基礎服務規格書/README.md)；v0.1 保留。
+
+分散式時間架構工程審閱稿（不取代本書各章）：[OAI-RUNTIME-ENG-004 v1.0](02C-OceanAI分散式時間架構與時間可靠性工程規格書/README.md)；v0.1 保留。
+
+深海計算視覺引擎審閱稿（不取代本書各章，也不改 emqxMP）：[OAI-VIS-ENG-001 v1.1](02D-OceanAI深海計算運維與診斷視覺引擎工程規格書/README.md)
+
+智能系統架構草案（不取代本書各章，也不改現網程式）：[OAI-AI-ARCH-001 v0.2](02E-OceanAI智能系統架構規格書/README.md)
+
+雲端運行服務與可觀測性整合工程草案（不取代本書各章，也不改現網程式）：[OAI-RUNTIME-CLOUD-001 v1.0](02F-OceanAI雲端運行服務架構與可觀測性整合工程規格書/README.md)
+
+運行智能體工程草案（不取代本書各章，也不改現網程式）：[OAI-AI-ENG-002 v1.0](02G-OceanAI運行智能體工程規格書/README.md)
+
+運行可靠性智能研究計劃（不取代本書各章，也不改現網程式）：[OAI-RES-001 v0.2](02H-OceanAI運行可靠性智能研究計劃/README.md)、[OAI-RES-ENG-001 v0.1](02H-OceanAI運行可靠性智能研究計劃/OAI-RES-ENG-001_v0.1.md)
 
 ## 章節目錄
 
