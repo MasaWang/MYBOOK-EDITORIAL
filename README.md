@@ -42,7 +42,7 @@
 |------|------|------|
 | **OceanAI系統** | 《OceanAI 系統》工程敘事整合版《讓空間協同為一 / Make spaces work as one》 | [OceanAI系統/README.md](OceanAI系統/README.md) |
 | **OceanAI系統架構** | 《OceanAI 系統架構》敘事書稿（書稿版 + 新書稿版）,中英對照 | [OceanAI系統架構/README.md](OceanAI系統架構/README.md) |
-| **智慧之海** | 哲學與架構專書《The Architecture of Intelligence》,六篇 ~20 章,中英對照 | [智慧之海/README.md](智慧之海/README.md) |
+| **智慧之海** | 《OceanAI：智慧之海》英中書稿，六部 24 章，後審候選 | [新版全書目錄](./%E6%9B%B8%E7%A8%BF-OceanAI%3A%E6%99%BA%E6%85%A7%E4%B9%8B%E6%B5%B7-IP/README_%E5%85%A8%E6%9B%B8%E5%BE%8C%E5%AF%A9%E5%80%99%E9%81%B8_2026-12-16.md) |
 
 ## 跨冊文件關係矩陣
 
@@ -75,7 +75,7 @@ L4  敘事書稿    OceanAI系統、OceanAI系統架構、智慧之海
 | [Artibird SKU與型號命名規範](Artibird%20SKU與型號命名規範/README.md) | SKU 與型號命名規範 | L3 產品 | 治理 | v1.0 | L3 工程規格 | 全產品線 | SKU／型號命名治理 |
 | [OceanAI系統](OceanAI系統/README.md) | OceanAI 系統（讓空間協同為一） | L4 書稿 | 敘事整合 | Prose | L1/L2 概念同源 | 書稿版章節 | 對外白皮書／工程敘事單檔 |
 | [OceanAI系統架構](OceanAI系統架構/README.md) | OceanAI 系統架構 | L4 書稿 | 敘事章節 | 書稿版＋新書稿版 | L1 概念同源 | [OceanAI系統](OceanAI系統/README.md) 整合單檔 | 架構敘事書稿；**不是規格書** |
-| [智慧之海](智慧之海/README.md) | The Architecture of Intelligence | L4 書稿 | 哲學專書 | — | OceanAI 思想脈絡 | — | 智慧架構哲學；不替代 L1–L3 規格 |
+| [智慧之海](./%E6%9B%B8%E7%A8%BF-OceanAI%3A%E6%99%BA%E6%85%A7%E4%B9%8B%E6%B5%B7-IP/README_%E5%85%A8%E6%9B%B8%E5%BE%8C%E5%AF%A9%E5%80%99%E9%81%B8_2026-12-16.md) | OceanAI: Ocean of Intelligence｜《智慧之海》 | L4 書稿 | 哲學專書 | 24 章後審候選 | OceanAI 思想脈絡 | — | 智慧架構哲學；不替代 L1–L3 規格 |
 
 **易混淆對照（勿合併）**
 
