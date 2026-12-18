@@ -52,6 +52,16 @@ ORT coordinates multiple ART deployments across physical spaces to extend author
 ORT 協同分布於不同物理空間的多個 ART，延展經授權的跨空間服務（空間延展）。Cloud、Edge 與 ART 分別承擔不同的計算與運行能力（深度計算）。可視化、分析與診斷共同支援兩個維度。跨場域服務須具備經驗證的授權、連線及服務契約；既有單場域控制路徑與本地權威保持不變。
 
 
+### 6.2.1 ORT and Local-First ART｜ORT 與本地優先 ART
+
+**EN**
+
+OceanAI Runtime (ORT) is the system-level Runtime architecture operating in the Cloud. ArtiOS Runtime (ART) is the Local-First Runtime operating on the Artibird ART Hub for its assigned home or school. Their codebases are independent and follow a common runtime model and scene execution logic. ART prioritizes supported local control, state management, scenes, and automation; validated local functions continue during Cloud disconnection when required local components remain available. ORT provides Cloud-side runtime services and cross-space coordination without implying automatic takeover of ART's local authority.
+
+**ZH-TW**
+
+OceanAI Runtime（ORT）是運行於 Cloud 的系統級 Runtime 架構。ArtiOS Runtime（ART）是運行於 Artibird ART Hub 的本地優先 Runtime，服務所屬家庭或學校。兩者程式碼獨立，遵循共同的 Runtime 模型與場景執行邏輯。ART 優先執行受支援的本地控制、狀態管理、場景與自動化；當必要本地元件仍可用時，已驗證的本地功能可在雲端斷線期間持續運行。ORT 提供雲端運行服務及跨空間協同，不代表自動接管 ART 的本地權威。
+
 ## **6.3 Runtime Functions**
 
 ## **6.3 Runtime 功能**
