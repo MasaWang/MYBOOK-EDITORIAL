@@ -268,13 +268,14 @@ ART 優先承擔受支援的本地控制、狀態管理、場景與自動化。�
 
 **EN**
 
-The ORT Operations Agent is the operations-intelligence component associated with the Cloud-based system-level ORT. It uses authorized Runtime evidence, including events, logs, health signals, and incident records where available, to support monitoring, triage, diagnostics, and reviewable reports. Its observations and recommendations do not independently change the authoritative Runtime or authorize automatic recovery. The currently documented GitHub AI incident-triage workflow is an evidenced implementation path; its live deployment status and its exact equivalence to the ORT Operations Agent require operational verification.
+The ORT Operations Agent is an operations-intelligence component within the Cloud-based system-level ORT architecture. It is designed to observe authorized Runtime events, logs, device and service health, and incident evidence across managed sites; identify anomalies; support triage and root-cause analysis; assess operational trends; and produce evidence-backed reports and recovery plans. It supports both Spatial Extension and Computational Depth through shared observability. Recommendations and recovery plans are subject to human approval; ART retains Local-First execution authority for its assigned site.
 
 **ZH-TW**
 
-ORT Operations Agent（ORT 運行智能體）是與雲端系統級 ORT 配合的運行智能組件。它在資料及權限允許的範圍內，使用 Runtime 事件、日誌、健康訊號與故障紀錄等證據，支援運行監控、故障分診、診斷及可審閱報告。其觀察與建議不自行改變權威 Runtime，也不授權自動恢復。GitHub 現有 AI 故障分診工作流程具有可核對的實作文件；其實際上線狀態，以及是否與 ORT Operations Agent 完全對應，仍須以運行證據核實。
+ORT Operations Agent（ORT 運行智能體）是雲端系統級 ORT 架構中的運行智能組件。其規劃能力涵蓋：觀察已納管場域中獲授權的 Runtime 事件、日誌、設備與服務健康狀態及故障證據；識別異常、支援故障分診與根因分析、評估運行趨勢，並產出有證據支持的報告與恢復方案。它以共用可觀測性能力支援空間延展與深度計算。恢復建議及方案須經人工審批；ART 保留所屬場域的本地優先執行權威。
 
 ---
+
 ## 6.6 Chapter Conclusion
 
 ## 6.6 章節結論
