@@ -1,4 +1,4 @@
-# OAI-AI-ENG-002 — OceanAI Operations Agent Engineering Specification
+# OAI-AI-ENG-002 — OceanAI Runtime Agent (ORA) Engineering Specification
 
 OceanAI 運行智能體工程規格書｜v1.0
 
@@ -21,11 +21,26 @@ Approval｜Author Review Required｜須經負責人審閱
 - **OAI-AI-ARCH-001 v0.2** — OceanAI AI Architecture Specification｜OceanAI 智能系統架構規格。
 - **OAI-RUNTIME-CLOUD-001 v1.0** — Cloud Runtime Service Architecture & Observability Integration｜雲端運行服務架構與可觀測性整合。
 
-Operations Agent 是 OceanAI AI 的第一個正式業務智能體，核心目標是：
+Runtime Agent (ORA) 是 OceanAI AI 的第一個正式業務智能體，核心目標是：
 
 **Understand how Runtime operates, identify what goes wrong, explain why, and recommend what to do next.**
 
 **理解 Runtime 如何運行、識別故障、分析原因，並提出下一步處置建議。**
+
+## ORA Functional Capabilities｜ORA 功能能力
+
+ORA 是 ORT 架構內的運行智能體。**Operations｜運維管理** 是 ORA 的一項功能能力，並非 ORA 的總體名稱。下表描述整體能力方向；首階段 MVP 範圍仍以第 1.2 節及驗收條件為準。
+
+| Capability｜功能能力 | Responsibility｜主要職責 | Scope｜階段 |
+| --- | --- | --- |
+| Runtime Monitoring｜運行監控 | 監測 Runtime、設備、命令、事件及健康狀態 | MVP P0 |
+| Operations｜運維管理 | 故障分診、事件處理、運維任務與人工審閱流程 | MVP P0 |
+| Diagnostics｜智能診斷 | 日誌分析、異常識別、證據關聯及根因假設 | MVP P0 |
+| Recovery Planning｜恢復規劃 | 提出恢復建議、風險與驗證步驟，交由人工審閱 | MVP P0；不自主執行 |
+| Runtime Intelligence｜運行智能 | 趨勢分析、預測性維護、運行優化與協同建議 | 趨勢分析先行；預測與優化屬後續擴展 |
+| Reporting｜運行報告 | 可視化、運行摘要、故障報告及證據追溯 | MVP P0 |
+
+**架構關係：OceanAI → ORT（OceanAI Runtime）→ ORA（OceanAI Runtime Agent）→ Functional Capabilities。** ORA 可分析、診斷及建議；控制與恢復執行權仍由具備權限的 Runtime 及人工審批流程管理。此處為功能規劃，不要求每項能力單獨部署智能體或服務。
 
 首階段優先完成四項真正可運行的能力：
 
@@ -53,19 +68,19 @@ Recovery Recommendation
 
 提出人工審閱的恢復方案，產生運行報告
 
-## 一、Operations Agent 系統架構圖
+## 一、Runtime Agent (ORA) 系統架構圖
 
-![Figure 1 — Operations Agent Architecture｜Operations Agent 工程架構](figure-1-operations-agent-architecture.png)
+![Figure 1 — Runtime Agent (ORA) Architecture｜Runtime Agent (ORA) 工程架構](figure-1-operations-agent-architecture.png)
 
-Figure 1 — Operations Agent Architecture｜Operations Agent 工程架構。此為邏輯資料流，實際報告應經受保護的服務 API 返回 Console；不要求每個 Agent 或模組單獨部署。
+Figure 1 — Runtime Agent (ORA) Architecture｜Runtime Agent (ORA) 工程架構。此為邏輯資料流，實際報告應經受保護的服務 API 返回 Console；不要求每個 Agent 或模組單獨部署。
 
 **本規格最重要的執行邊界：**
 
-Operations Agent 可以分析 Runtime、解釋故障、生成恢復建議；設備控制與恢復執行仍由 Runtime 管理。MVP 不賦予 Agent 自主執行恢復操作的權限。
+Runtime Agent (ORA) 可以分析 Runtime、解釋故障、生成恢復建議；設備控制與恢復執行仍由 Runtime 管理。MVP 不賦予 Agent 自主執行恢復操作的權限。
 
 ## 二、正式工程規格
 
-# OAI-AI-ENG-002 — OceanAI Operations Agent Engineering Specification
+# OAI-AI-ENG-002 — OceanAI Runtime Agent (ORA) Engineering Specification
 
 **OceanAI 運行智能體工程規格書**
 
@@ -78,7 +93,9 @@ Deployment｜部署：Cloud Mode｜雲端模式
 
 ## 1. Executive Summary｜執行摘要
 
-OceanAI Operations Agent 是 OceanAI AI System 的第一個正式業務智能體，負責理解 Cloud Runtime 的運行資料，完成運行分析、異常識別、故障診斷、恢復建議與可視化報告。
+**Naming｜命名：** OceanAI Runtime Agent（ORA）為正式名稱；Operations｜運維管理為 ORA 內部功能能力。本文既有 `OPS-*`、`OA-*`、`OperationsTask` 及 API 契約識別碼暫予保留，以維持規格引用與介面相容；後續如需調整，另行版本化審查。
+
+OceanAI Runtime Agent (ORA) 是 OceanAI AI System 的第一個正式業務智能體，負責理解 Cloud Runtime 的運行資料，完成運行分析、異常識別、故障診斷、恢復建議與可視化報告。
 
 本工程應在現有 OceanAI Cloud Production 架構上增量實施，不要求重構 Cloud Runtime、不修改設備控制協議，也不改變既有 App 控制流程。
 
@@ -116,7 +133,7 @@ OceanAI Operations Agent 是 OceanAI AI System 的第一個正式業務智能體
 
 ## 2. System Dependencies｜系統相依關係
 
-Operations Agent 必須整合 OceanAI AI 四個共用模組。
+Runtime Agent (ORA) 必須整合 OceanAI AI 四個共用模組。
 
 ### 2.1 AI Gateway｜智能服務閘道
 
@@ -160,7 +177,7 @@ Operations Agent 必須整合 OceanAI AI 四個共用模組。
 - 故障證據查詢
 - 恢復歷史查詢
 
-Operations Agent 不得直接持有 MQTT 控制憑證、Cloud Runtime 管理員憑證或 Production 資料庫寫入權限。
+Runtime Agent (ORA) 不得直接持有 MQTT 控制憑證、Cloud Runtime 管理員憑證或 Production 資料庫寫入權限。
 
 ---
 
@@ -281,7 +298,7 @@ Telemetry Adapter 的設計要求：
 - 失敗隔離
 - 背壓控制
 
-嚴禁在 emqxMP 的 MQTT 訊息回呼中同步呼叫 LLM 或遠端 Operations Agent。
+嚴禁在 emqxMP 的 MQTT 訊息回呼中同步呼叫 LLM 或遠端 Runtime Agent (ORA)。
 
 ### 4.3 Required Runtime Data｜必要運行資料
 
@@ -546,7 +563,7 @@ Console 必須能從圖表鑽取到 Incident、Trace，再追溯至來源事件�
 
 ### 9.1 Runtime Isolation｜運行隔離
 
-Operations Agent、模型供應商與報告服務失效時，既有設備控制必須繼續運行。
+Runtime Agent (ORA)、模型供應商與報告服務失效時，既有設備控制必須繼續運行。
 
 ### 9.2 Evidence Integrity｜證據完整性
 
@@ -620,7 +637,7 @@ Incident、Trace 和原始事件應保留識別碼及來源版本。
 
 完成恢復建議、人工審閱流程和可視化運維報告。
 
-交付：Operations Agent MVP。
+交付：Runtime Agent (ORA) MVP。
 
 ### P5 — Production Validation｜正式環境驗收
 
@@ -653,7 +670,7 @@ MVP 不得僅以模擬資料或模型示範作為正式完成證據。
 
 ## 12. Completion Criteria｜完成條件
 
-Operations Agent MVP 必須實際完成以下閉環：
+Runtime Agent (ORA) MVP 必須實際完成以下閉環：
 
 **Cloud Runtime Events → Health Metrics → Incident → Diagnostic Context → AI Diagnosis → Recovery Recommendation → Visual Report**
 
@@ -667,7 +684,7 @@ Operations Agent MVP 必須實際完成以下閉環：
 
 ## 13. Engineering Conclusion｜工程結論
 
-OceanAI Operations Agent 應成為 OceanAI Runtime Intelligence 的第一個工程實現。
+OceanAI Runtime Agent (ORA) 應成為 OceanAI Runtime Intelligence 的第一個工程實現。
 
 **Observe the Runtime. Diagnose with Evidence. Recommend with Responsibility.**
 
@@ -683,7 +700,7 @@ End of Specification｜規格結束
 
 規格正文建立了責任邊界，以下補足工程師可以直接實現的契約。
 
-### 1. Operations Agent Task API
+### 1. Runtime Agent (ORA) Task API
 
 `POST /api/v1/ai/operations/tasks`
 
@@ -765,7 +782,7 @@ End of Specification｜規格結束
 
 ## 四、首個真正需要驗證的故障案例
 
-我建議用 **Command Timeout｜命令逾時** 作為 Operations Agent 的第一個端到端驗收案例。
+我建議用 **Command Timeout｜命令逾時** 作為 Runtime Agent (ORA) 的第一個端到端驗收案例。
 
 Example｜示例測試，非線上實測
 
@@ -781,7 +798,7 @@ Example｜示例測試，非線上實測
 
 必須特別處理現有 MQTT 協議可能缺少完整 Command ID 的情況。若只能依設備和時間推估關聯，Agent 應標示 `INFERRED`；如果多條命令無法分辨，就標記 `UNRESOLVED`。
 
-這是判斷 Operations Agent 能否真正診斷，而非只是總結日誌文字的核心驗收點。
+這是判斷 Runtime Agent (ORA) 能否真正診斷，而非只是總結日誌文字的核心驗收點。
 
 ## 五、Codex 工程任務與交付要求
 
@@ -798,7 +815,7 @@ Example｜示例測試，非線上實測
 
 ### 第一個 Codex 任務指令
 
-**TASK-OAI-AI-ENG-002-P0 — Operations Agent Runtime Data Audit**
+**TASK-OAI-AI-ENG-002-P0 — Runtime Agent (ORA) Runtime Data Audit**
 
 Read Only｜唯讀模式 · 不修改既有程式或 Production
 
@@ -806,7 +823,7 @@ Read Only｜唯讀模式 · 不修改既有程式或 Production
 
 | 審閱項目 | 目前狀態 |
 | --- | --- |
-| Operations Agent 產品目標 | 已形成規格 |
+| Runtime Agent (ORA) 產品目標 | 已形成規格 |
 | 四個 Agent 邏輯角色 | 已形成規格 |
 | Cloud Runtime 資料對接 | 已形成設計契約 |
 | Agent 工具與權限 | 已形成規格 |
@@ -818,8 +835,8 @@ Read Only｜唯讀模式 · 不修改既有程式或 Production
 
 ### 最終工程建議
 
-**OAI-AI-ENG-002 v1.0** 應成為 OceanAI Operations Agent 的主要工程規格，與 **OAI-AI-ARCH-001 v0.2**（AI 系統架構）和 **OAI-RUNTIME-CLOUD-001 v1.0**（Cloud Runtime 觀測整合）共同構成第一階段工程基準。
+**OAI-AI-ENG-002 v1.0** 應成為 OceanAI Runtime Agent (ORA) 的主要工程規格，與 **OAI-AI-ARCH-001 v0.2**（AI 系統架構）和 **OAI-RUNTIME-CLOUD-001 v1.0**（Cloud Runtime 觀測整合）共同構成第一階段工程基準。
 
 我建議**先交付真實 Runtime 日誌接入、可視化、故障診斷與報告生成**。後續再將 Session Log → Memory → Skill → Validation 納入第二階段，發展可驗證的 Agent 技能演進能力。
 
-本規格已在對話中形成完整草案，也未宣稱現有 Operations Agent 已完成實作。
+本規格已在對話中形成完整草案，也未宣稱現有 Runtime Agent (ORA) 已完成實作。
