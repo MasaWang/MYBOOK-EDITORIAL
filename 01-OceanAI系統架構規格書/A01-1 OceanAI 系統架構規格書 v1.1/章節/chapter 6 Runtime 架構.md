@@ -249,6 +249,21 @@ OceanAI Runtime（ORT）是系統級運行架構。ORT Cloud Runtime 是其雲�
 
 ---
 
+### 6.5.1 System-Level Cloud Runtime and Local-First ART｜系統級雲端 Runtime 與本地優先 ART
+
+**EN**
+
+OceanAI provides the system-level intelligence architecture for intelligent spaces. OceanAI Runtime (ORT) is the system-level Runtime architecture operating in the Cloud, providing runtime services and cross-space coordination for managed sites. ArtiOS Runtime (ART) is the Local-First Runtime implementation operating on an Artibird ART Hub, serving the home or school assigned to that Hub. ORT and ART have independent codebases and follow a common runtime model and scene execution logic.
+
+ART prioritizes supported local control, state management, scenes, and automation. When Cloud connectivity is unavailable, validated local functions continue while the required Hub, local network, access, and devices remain available. Cloud services support cross-site coordination, synchronization, and enhancement without automatically replacing local execution authority.
+
+**ZH-TW**
+
+OceanAI 提供面向智能空間的系統級智能架構。OceanAI Runtime（ORT）是**運行於 Cloud 的系統級 Runtime 架構**，為已納管場域提供運行服務與跨空間協同。ArtiOS Runtime（ART）是**運行於 Artibird ART Hub 的本地優先 Runtime**，服務該 Hub 所屬的一個家庭或一所學校。ORT 與 ART 各有獨立程式碼，並遵循共同的 Runtime 模型與場景執行邏輯。
+
+ART 優先承擔受支援的本地控制、狀態管理、場景與自動化。雲端連線中斷時，只要 Hub、區域網路、設備接入及相關設備仍具備必要條件，已驗證的本地功能便可持續運行。雲端服務支援跨場域協同、同步及能力增強，不因此自動取代本地執行權威。
+
+---
 ## 6.6 Chapter Conclusion
 
 ## 6.6 章節結論
