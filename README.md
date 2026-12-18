@@ -1,16 +1,16 @@
 # MYBOOK-EDITORIAL｜OceanAI / Artibird 文件庫
 
-OceanAI 是系統名。Artibird 是硬體產品名。
+本文件庫集中管理 OceanAI 系統架構、工程規格、Artibird 產品文件，以及相關架構敘事與《智慧之海》書稿。
 
-資料夾按編號排列，也是約束順序。上面的規格約束下面的規格。書稿沿用同一套概念，不改規格條文。工程規格書標題裡的「OceanAI / Artibird」表示系統如何整合 Artibird 硬體；這份仍是 OceanAI 的系統工程規格。
+**OceanAI** 是智能空間的系統架構；**Artibird** 是承載實體能力的設備與產品系統。工程文件中的「OceanAI / Artibird」表示兩者的整合關係，系統工程規格仍歸屬 OceanAI。
 
-## 跨冊文件關係矩陣
+## 文件體系與使用方式
 
-`01` 架構規格 v1.1 約束 `02` 工程規格 v1.0，再往下是 `03`–`06` 的產品規格。`07` 是架構敘事的分冊，`08` 是同一套故事的整合單檔，`09` 是《智慧之海》書稿。`07`–`09` 不改 `01`–`06`。
+文件依編號組織。**01–06** 是架構、工程與產品規格；**07–09** 是架構敘事及書稿。規格文件依層級承接：01 為 02 提供架構依據，02 再銜接 03–06 的產品規格。07–09 沿用相關概念，不直接修改 01–06 的規格要求。
 
-`02A`–`02H` 掛在 `02` 下面，不取代 `02` 的 19 章。除了已標成 v1.0 的 Runtime 規格，其餘尚未批准，也不改現網程式。
+**02A–02H** 是 02 之下的專題文件，用於展開 Runtime、雲端服務、時間架構、智能系統、運維與研究等內容，並與 02 的 19 章保持關聯。各文件的版本、審閱及批准狀態以表格標示為準。
 
-軟體工程師查現網：[iot-docs](https://github.com/KristampsWong/iot-docs)。硬體工程師查產品規格和硬體：[product-data](https://github.com/MasaWang/artibird-engineering/tree/main/product-data)。
+工程資料入口：軟體工程參考 [iot-docs](https://github.com/KristampsWong/iot-docs)；硬體產品資料參考 [artibird-engineering / product-data](https://github.com/MasaWang/artibird-engineering/tree/main/product-data)。
 
 ## 文件
 
@@ -34,4 +34,5 @@ OceanAI 是系統名。Artibird 是硬體產品名。
 | 08 | [OceanAI系統](08-OceanAI系統/README.md) | 《讓空間協同為一》整合單檔 |
 | 09 | [書稿-OceanAI:智慧之海-IP](./09-%E6%9B%B8%E7%A8%BF-OceanAI%3A%E6%99%BA%E6%85%A7%E4%B9%8B%E6%B5%B7-IP/README_%E5%85%A8%E6%9B%B8%E5%BE%8C%E5%AF%A9%E5%80%99%E9%81%B8_2026-12-16.md) | 《智慧之海》英中書稿，六部 24 章。不替代 01–06 |
 
-每份文件有章節 Markdown 和 `README.md`，並保留 `完整版.md` 與原始 `.docx`。
+
+各分冊以章節 Markdown 與 `README.md` 供閱讀及維護；如該分冊提供 `完整版.md` 或原始 `.docx`，亦予以保留。
