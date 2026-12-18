@@ -22,6 +22,17 @@ The purpose is to provide a detailed blueprint for system intelligence operation
 
 ---
 
+
+### Spatial Extension and Computational Depth｜空間延展與深度計算
+
+**EN**  
+Spatial Extension describes how the OceanAI Runtime (ORT) architecture organizes and coordinates distributed ArtiOS Runtime (ART) deployments, extending authorized services across physical spaces. Computational Depth describes how computing and intelligence participate across Cloud, Edge, and ART. The two dimensions support Continuous Runtime; visualization, analysis, and diagnostics serve both dimensions as shared observability capabilities. Cloud-only sites remain supported, and each controlled resource retains one documented authoritative Runtime.
+
+**ZH-TW**  
+空間延展描述 OceanAI Runtime（ORT）架構如何組織與協同分布於不同物理空間的 ArtiOS Runtime（ART），讓經授權的服務跨越不同場域。深度計算描述 Cloud、Edge 與 ART 等層次如何參與計算與智能處理。兩個維度共同支援持續運行；可視化、分析與診斷是兩個維度共用的可觀測性能力。純雲端場域仍屬受支援部署模式，每項受控資源仍須保有明確的權威 Runtime。
+
+---
+
 ## 6.2 Runtime Functions
 
 ## 6.2 Runtime 功能

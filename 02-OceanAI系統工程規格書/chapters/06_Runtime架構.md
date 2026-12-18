@@ -42,6 +42,16 @@ Gate 提供設備接入。Artibird
 設備提供互動、感知、執行、同步與視覺上下文。OceanAI Cloud 與 OceanAI
 Edge 在部署配置支援時參與系統運作。
 
+
+### Spatial Extension and Computational Depth｜空間延展與深度計算
+
+**EN**  
+ORT coordinates multiple ART deployments across physical spaces to extend authorized cross-space services (Spatial Extension). Cloud, Edge, and ART contribute different processing and runtime capabilities (Computational Depth). Both dimensions share visualization, analysis, and diagnostics. Cross-site services require verified authorization, connectivity and service contracts; existing single-site control paths and local authority remain unchanged.
+
+**ZH-TW**  
+ORT 協同分布於不同物理空間的多個 ART，延展經授權的跨空間服務（空間延展）。Cloud、Edge 與 ART 分別承擔不同的計算與運行能力（深度計算）。可視化、分析與診斷共同支援兩個維度。跨場域服務須具備經驗證的授權、連線及服務契約；既有單場域控制路徑與本地權威保持不變。
+
+
 ## **6.3 Runtime Functions**
 
 ## **6.3 Runtime 功能**
