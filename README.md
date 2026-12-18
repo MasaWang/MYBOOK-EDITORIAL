@@ -2,7 +2,7 @@
 
 本文件庫集中管理 OceanAI 系統架構、工程規格、Artibird 產品文件，以及相關架構敘事與《智慧之海》書稿。
 
-**OceanAI** 是智能空間的系統架構；**Artibird** 是承載實體能力的設備與產品系統。工程文件中的「OceanAI / Artibird」表示兩者的整合關係，系統工程規格仍歸屬 OceanAI。
+**OceanAI** 是智能空間的系統架構；**Artibird** 是承載實體能力的設備與產品線。工程文件中的「OceanAI / Artibird」表示兩者的整合關係，系統工程規格仍歸屬 OceanAI。
 
 ## 文件體系與使用方式
 
