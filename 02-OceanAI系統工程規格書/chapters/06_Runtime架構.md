@@ -62,15 +62,15 @@ OceanAI Runtime (ORT) is the system-level Runtime architecture operating in the 
 
 OceanAI Runtime（ORT）是運行於 Cloud 的系統級 Runtime 架構。ArtiOS Runtime（ART）是運行於 Artibird ART Hub 的本地優先 Runtime，服務所屬家庭或學校。兩者程式碼獨立，遵循共同的 Runtime 模型與場景執行邏輯。ART 優先執行受支援的本地控制、狀態管理、場景與自動化；當必要本地元件仍可用時，已驗證的本地功能可在雲端斷線期間持續運行。ORT 提供雲端運行服務及跨空間協同，不代表自動接管 ART 的本地權威。
 
-### 6.2.2 ORT Operations Agent engineering boundary｜ORT 運行智能體工程邊界
+### 6.2.2 ORT Operations Agent capabilities｜ORT 運行智能體能力
 
 **EN**
 
-The ORT Operations Agent consumes authorized operational evidence and supports incident classification, component attribution, diagnostic reasoning, and reports. The documented AI triage workflow retrieves incident evidence from production emqxMP, executes Codex analysis in a read-only sandbox, and uses a separate controlled workflow step to create or update GitHub incident issues. Scheduled execution is conditional on repository configuration; the presence of workflow source does not establish that scheduled production execution is enabled. Automated code modification, deployment, and recovery are outside this documented agent boundary. Human review remains responsible for repair and recovery decisions.
+The ORT Operations Agent is designed for Runtime monitoring, anomaly detection, incident triage, component attribution, root-cause analysis, operational trend analysis, evidence-backed reporting, and recovery planning. It accesses operational data through authorized read interfaces, preserves evidence provenance and diagnostic uncertainty, and submits recovery proposals to a human review queue. Its analysis must not silently alter commands, scenes, authoritative state, application code, or production configuration. Integration with ART respects Local-First execution and site-level authority.
 
 **ZH-TW**
 
-ORT Operations Agent 使用經授權的運行證據，支援故障分類、組件歸屬、診斷推理與報告。現有 AI 分診工作流程的文件顯示：系統由生產 emqxMP 擷取故障證據，透過唯讀沙箱中的 Codex 進行分析，再由獨立且受控的流程步驟建立或更新 GitHub 故障 Issue。排程執行取決於儲存庫配置；存在工作流程原始檔不代表生產排程已啟用。自動修改程式碼、部署及恢復均不屬於此處已記載的智能體權限。修復與恢復決策仍須人工覆核。
+ORT Operations Agent 規劃支援 Runtime 運行監控、異常識別、故障分診、組件歸屬、根因分析、運行趨勢分析、有證據支持的報告及恢復規劃。它透過授權的唯讀介面取得運行資料，保留證據來源與診斷不確定性，並將恢復方案提交人工審批。其分析不得自行修改指令、場景、權威狀態、應用程式碼或生產配置。與 ART 的整合須遵守本地優先執行及場域權威原則。
 
 ## **6.3 Runtime Functions**
 
