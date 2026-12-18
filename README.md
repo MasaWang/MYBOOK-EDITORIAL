@@ -1,6 +1,6 @@
 # MYBOOK-EDITORIAL｜OceanAI / Artibird 文件庫
 
-OceanAI 是系統名。Artibird 是硬體產品名。Artibird 沒有系統規格書。
+OceanAI 是系統名。Artibird 是硬體產品名。
 
 資料夾按編號排列，也是約束順序。上面的規格約束下面的規格。書稿沿用同一套概念，不改規格條文。工程規格書標題裡的「OceanAI / Artibird」表示系統如何整合 Artibird 硬體；這份仍是 OceanAI 的系統工程規格。
 
