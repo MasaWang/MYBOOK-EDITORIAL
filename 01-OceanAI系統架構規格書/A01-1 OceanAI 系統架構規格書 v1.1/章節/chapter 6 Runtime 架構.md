@@ -264,6 +264,17 @@ OceanAI 提供面向智能空間的系統級智能架構。OceanAI Runtime（ORT
 ART 優先承擔受支援的本地控制、狀態管理、場景與自動化。雲端連線中斷時，只要 Hub、區域網路、設備接入及相關設備仍具備必要條件，已驗證的本地功能便可持續運行。雲端服務支援跨場域協同、同步及能力增強，不因此自動取代本地執行權威。
 
 ---
+### 6.5.2 ORT Operations Agent｜ORT 運行智能體
+
+**EN**
+
+The ORT Operations Agent is the operations-intelligence component associated with the Cloud-based system-level ORT. It uses authorized Runtime evidence, including events, logs, health signals, and incident records where available, to support monitoring, triage, diagnostics, and reviewable reports. Its observations and recommendations do not independently change the authoritative Runtime or authorize automatic recovery. The currently documented GitHub AI incident-triage workflow is an evidenced implementation path; its live deployment status and its exact equivalence to the ORT Operations Agent require operational verification.
+
+**ZH-TW**
+
+ORT Operations Agent（ORT 運行智能體）是與雲端系統級 ORT 配合的運行智能組件。它在資料及權限允許的範圍內，使用 Runtime 事件、日誌、健康訊號與故障紀錄等證據，支援運行監控、故障分診、診斷及可審閱報告。其觀察與建議不自行改變權威 Runtime，也不授權自動恢復。GitHub 現有 AI 故障分診工作流程具有可核對的實作文件；其實際上線狀態，以及是否與 ORT Operations Agent 完全對應，仍須以運行證據核實。
+
+---
 ## 6.6 Chapter Conclusion
 
 ## 6.6 章節結論
