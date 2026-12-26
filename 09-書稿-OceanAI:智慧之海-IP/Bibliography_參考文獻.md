@@ -43,3 +43,33 @@ Scheper, Hinnerk. *Bauhaus-building Dessau (1925–1926), orientation plan*. 192
 Simon, Herbert A. *The Sciences of the Artificial*. 3rd ed. Cambridge, MA: MIT Press, 1996. Chapter 5, “The Science of Design: Creating the Artificial.” [Source](https://knowen-production.s3.amazonaws.com/uploads/attachment/file/2004/Simon_Herbert_A_The_Sciences_of_the_Artificial_3rd_ed.pdf#page=123).
 
 赫伯特・司馬賀（Herbert A. Simon），《人工科學》，第 3 版，MIT Press，1996 年。第五章〈設計的科學：創造人工事物〉。 [原始來源](https://knowen-production.s3.amazonaws.com/uploads/attachment/file/2004/Simon_Herbert_A_The_Sciences_of_the_Artificial_3rd_ed.pdf#page=123)。
+
+### Marten 2001
+
+Marten, Gerald G. *Human Ecology: Basic Concepts for Sustainable Development*. Earthscan, 2001. Chapter 1, “Introduction.” [Source](https://gerrymarten.com/human-ecology/english/chapter-01.html).
+
+Gerald G. Marten，《人類生態學：永續發展的基本概念》，Earthscan，2001 年。第一章〈導論〉。 [原始來源](https://gerrymarten.com/human-ecology/english/chapter-01.html)。
+
+### MIT Responsive Environments
+
+MIT Media Lab. “Responsive Environments.” Research group overview. [Source](https://responsive.media.mit.edu/).
+
+麻省理工學院媒體實驗室（MIT Media Lab），〈Responsive Environments｜回應式環境〉，研究團隊簡介。 [原始來源](https://responsive.media.mit.edu/)。
+
+### APA Environmental Psychology 2018
+
+American Psychological Association. “Environmental Psychology.” *APA Dictionary of Psychology*. Updated April 19, 2018. [Source](https://dictionary.apa.org/environmental-psychology).
+
+美國心理學會，《APA 心理學詞典》，〈環境心理學〉，2018 年 4 月 19 日更新。 [原始來源](https://dictionary.apa.org/environmental-psychology)。
+
+### NRCS Soil Biota 2024
+
+USDA Natural Resources Conservation Service. *Rangeland Soil Health: Soil Biota*. May 2024, p. 2. [Source](https://www.nrcs.usda.gov/sites/default/files/2024-05/Rangeland%20Soil%20Health%20Soil%20Biota%20SD-FS-85b%205-9-24.pdf#page=2).
+
+美國農業部自然資源保育局，《牧場土壤健康：土壤生物》，2024 年 5 月，第 2 頁。 [原始來源](https://www.nrcs.usda.gov/sites/default/files/2024-05/Rangeland%20Soil%20Health%20Soil%20Biota%20SD-FS-85b%205-9-24.pdf#page=2)。
+
+### NPS Natural Lightscape
+
+U.S. National Park Service. “Natural Lightscape Factsheet.” [Source](https://www.nps.gov/subjects/concessions/nlf.htm).
+
+美國國家公園管理局，〈自然光景資料說明〉。 [原始來源](https://www.nps.gov/subjects/concessions/nlf.htm)。
